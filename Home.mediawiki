@@ -1,0 +1,7 @@
+
+The idea of this app is a super-simple installer for putting Debian on your Android phone.  It requires root, and will probably require Cyanogenmod for the near future.  The big advantage over other methods is that the whole thing rungs on the phone, you don't need to prepare anything on a different computer.
+
+== sources of inspiration ==
+
+* http://www.saurik.com/id/10
+* http://lanrat.com/android/debian
