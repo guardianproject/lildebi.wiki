@@ -1,0 +1,25 @@
+
+Here's the output from a Motorola Droid Verizon running Android 2.2 FRG83G, which does not support ext2:
+
+<pre>
+ $  cat /proc/filesystems
+ nodev	sysfs
+ nodev	rootfs
+ nodev	bdev
+ nodev	proc
+ nodev	cgroup
+ nodev	tmpfs
+ nodev	binfmt_misc
+ nodev	debugfs
+ nodev	sockfs
+ nodev	usbfs
+ nodev	pipefs
+ nodev	anon_inodefs
+ nodev	inotifyfs
+ nodev	devpts
+ nodev	ramfs
+ 	vfat
+ 	msdos
+ 	yaffs
+ 	yaffs2
+</pre>
