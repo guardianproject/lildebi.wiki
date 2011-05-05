@@ -2,8 +2,30 @@ Lildebi requires that your phone supports the ext2 filesystem.  To check if your
 
  cat /proc/filesystems
 
-Here's the output from a Motorola Droid Verizon running Android 2.2 FRG83G, which does not support ext2:
+Here's a HTC MyTouch 3G T-Mobile running Android 2.2.1 which does support ext2 and ext3:
+<pre>
+$  cat /proc/filesystems
+nodev	sysfs
+nodev	rootfs
+nodev	bdev
+nodev	proc
+nodev	cgroup
+nodev	tmpfs
+nodev	debugfs
+nodev	sockfs
+nodev	pipefs
+nodev	anon_inodefs
+nodev	inotifyfs
+nodev	devpts
+	ext3
+	ext2
+nodev	ramfs
+	vfat
+	yaffs
+	yaffs2
+</pre>
 
+Here's the output from a Motorola Droid Verizon running Android 2.2 FRG83G, which does not support ext2:
 <pre>
  $  cat /proc/filesystems
  nodev	sysfs
