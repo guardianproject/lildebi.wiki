@@ -1,3 +1,6 @@
+Lildebi requires that your phone supports the ext2 filesystem.  To check if your device supports the ext2 filesystem, you need to run a command from the terminal or '''adb shell'''.  To get the list of supported filesystems on your device, run this on either '''adb shell''' or a Terminal app on your device:
+
+ cat /proc/filesystems
 
 Here's the output from a Motorola Droid Verizon running Android 2.2 FRG83G, which does not support ext2:
 
