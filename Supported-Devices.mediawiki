@@ -1,0 +1,13 @@
+
+These devices all have support for ext2 filesystem, which lildebi needs for creating a loopback filesystem for the Debian install:
+{|
+! Device !! OS Version !! supported file systems
+|-
+| (any) || CyanogenMod 7 || ext2, ext3
+|- 
+|Samsung Galaxy S Vibrant T-Mobile SGH-T959 || Android 2.2_r8 FROYO.UVKA6 || ext2
+|- 
+|Samsung Nexus S AT&T || Android 2.3 || ext2, ext3, ext4
+|- 
+|Barnes & Noble nook wifi 1005x || Android || ext2, ext3
+|}
