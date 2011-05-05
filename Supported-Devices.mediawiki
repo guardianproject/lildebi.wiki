@@ -1,3 +1,6 @@
+Lildebi requires that your phone supports the ext2 filesystem.  To check if your device supports the ext2 filesystem, you need to run a command from the terminal or '''adb shell'''.  To get the list of supported filesystems on your device, run this on either '''adb shell''' or a Terminal app on your device:
+
+ cat /proc/filesystems
 
 These devices all have support for ext2 filesystem, which lildebi needs for creating a loopback filesystem for the Debian install:
 {|
