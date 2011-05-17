@@ -12,3 +12,6 @@ To try it on your device, first check if it is supported: [[Supported Devices]]
 
 * http://www.saurik.com/id/10
 * http://lanrat.com/android/debian
+
+== ideas for improvement ==
+* use zip instead of tar and unpack in Java
