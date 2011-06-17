@@ -18,6 +18,7 @@ Currently the install process is quite fragile because it doesn't handle the And
 
 * http://www.saurik.com/id/10
 * http://lanrat.com/android/debian
+* http://androlinux.com/android-ubuntu-development/how-to-install-ubuntu-on-android/
 
 == ideas for improvement ==
 * use zip instead of tar and unpack in Java
