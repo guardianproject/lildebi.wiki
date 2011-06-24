@@ -4,9 +4,9 @@ These devices all have support for ext2 filesystem, which lildebi needs for crea
 {|
 ! Device !! OS Version !! supported file systems
 |-
-| (any) || CyanogenMod 6.1.0 || ext2, ext3, ext4
+| (any with ext2 support) || CyanogenMod 6.1.0 || ext2, ext3, ext4
 |-
-| (any) || CyanogenMod 7 || ext2, ext3, ext4
+| (any with ext2 support) || CyanogenMod 7 || ext2, ext3, ext4
 |- 
 |Samsung Galaxy S Vibrant T-Mobile SGH-T959 || Android 2.2_r8 FROYO.UVKA6 || ext2
 |- 
