@@ -28,3 +28,8 @@ If you want to use ssh with onion addresses, then install Orbot on your phone, a
 
 == ideas for improvement ==
 * use zip instead of tar and unpack in Java
+* make it download debootstrap directly from Debian
+* check supported filesystems and offer them as options (CM supports ext2, Nexus S supports ext4, etc.)
+* allow filesystem select in setup (eg. ext2, ext3, ext4, yaffs2?)
+* WiFi Autostart pref - start debian when wifi starts
+* disable screen lock pref - prevent sleep when debian running
