@@ -25,10 +25,12 @@ If you want to use ssh with onion addresses, then install Orbot on your phone, a
 You can ''apt-get install'' anything that Debian has to offer, including all sorts of services like HTTP servers, SSH, etc.  Here's the start of a catalog of what's working now, and what's known to not work yet.
 
 === working ===
+
 * sshd
 * lighttpd
 
 === not working yet ===
+
 * apache
 * jabberd14
 * ejabberd
