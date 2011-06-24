@@ -27,6 +27,7 @@ You can ''apt-get install'' anything that Debian has to offer, including all sor
 === working ===
 
 * sshd
+* dropbear
 * lighttpd
 
 === not working yet ===
