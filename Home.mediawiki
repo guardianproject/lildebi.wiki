@@ -14,6 +14,8 @@ To try it on your device, first check if it is supported: [[Supported Devices]]
 
 Currently the install process is quite fragile because it doesn't handle the Android lifecycle.  Your best bet for getting a complete install is to plug in your phone, start the install process, and don't touch the phone while it runs the install.  On an HTC Wildfire, it took under an hour to create a 600MB image and install a Debian/stable basic setup.
 
+If the install fails, you can try downloading a pre-build image from the github Downloads.
+
 == using Debian ==
 
 Once the install has finished, you probably want to use debian.  If you have a terminal emulator, you can start there.  We use [https://github.com/jackpal/Android-Terminal-Emulator Android Terminal Emulator]. First run <code>su</code> to get a root shell, then <code>/data/data/info.guardianproject.lildebi/app_bin/debian</code> to set up the Debian chroot.  You should see the shell prompt turn to <code>root@localhost:/#</code>.  Now you can install stuff, like ''sshd'' is especially useful: <code>apt-get install ssh</code> then <code>/etc/init.d/ssh start</code>.
