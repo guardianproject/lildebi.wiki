@@ -14,7 +14,7 @@ To try it on your device, first check if it is supported: [[Supported Devices]]
 
 Currently the install process is quite fragile because it doesn't handle the Android lifecycle.  Your best bet for getting a complete install is to plug in your phone, start the install process, and don't touch the phone while it runs the install.  On an HTC Wildfire, it took under an hour to create a 600MB image and install a Debian/stable basic setup.
 
-If the install fails, you can try downloading a pre-build image from the github Downloads.
+If the install fails, you can try downloading a pre-built image from the github Downloads: [https://github.com/downloads/guardianproject/lildebi/debian-squeeze.img.bz2 debian-squeeze.img.bz2], bunzip2 it, and copy the debian.img to the SD card.
 
 == using Debian ==
 
