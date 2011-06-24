@@ -20,16 +20,32 @@ Once the install has finished, you probably want to use debian.  If you have a t
 
 If you want to use ssh with onion addresses, then install Orbot on your phone, and follow these instructions from Debian/Ubuntu for ssh'ing to your phone: http://www.mancoosi.org/~abate/hidden-ssh-service-tor
 
-== sources of inspiration ==
+== Using LilDebi as a Server ==
 
-* http://www.saurik.com/id/10
-* http://lanrat.com/android/debian
-* http://androlinux.com/android-ubuntu-development/how-to-install-ubuntu-on-android/
+You can ''apt-get install'' anything that Debian has to offer, including all sorts of services like HTTP servers, SSH, etc.  Here's the start of a catalog of what's working now, and what's known to not work yet.
+
+=== working ===
+* sshd
+* lighttpd
+
+=== not working yet ===
+* apache
+* jabberd14
+* ejabberd
+* polipo/tor
+
 
 == ideas for improvement ==
+
 * use zip instead of tar and unpack in Java
 * make it download debootstrap directly from Debian
 * check supported filesystems and offer them as options (CM supports ext2, Nexus S supports ext4, etc.)
 * allow filesystem select in setup (eg. ext2, ext3, ext4, yaffs2?)
 * WiFi Autostart pref - start debian when wifi starts
 * disable screen lock pref - prevent sleep when debian running
+
+== sources of inspiration ==
+
+* http://www.saurik.com/id/10
+* http://lanrat.com/android/debian
+* http://androlinux.com/android-ubuntu-development/how-to-install-ubuntu-on-android/
