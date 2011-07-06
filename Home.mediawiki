@@ -24,6 +24,15 @@ If you want to use ssh with onion addresses, then install Orbot on your phone, a
 
 == Using LilDebi as a Server ==
 
+Debian gives you a huge array of server software to install and run on your Android device.  It is also possible for Lil' Debi to start and stop everything using the `rc` scripts that all daemons in Debian install.  If you don't want the shutdown procedure to halt/power-off your phone, you need to remove those scripts.  To do that, run these commands in your debian shell (via ssh is probably the easiest):
+
+ update-rc.d -f halt remove
+ update-rc.d -f reboot remove
+
+To have Lil' Debi start and stop everything automatically you need to set up the preferences:
+* Post-start Script: '''/etc/init.d/rc 2'''
+* Pre-stop Script: '''/etc/init.d/rc 0'''
+
 You can ''apt-get install'' anything that Debian has to offer, including all sorts of services like HTTP servers, SSH, etc.  Here's the start of a catalog of what's working now, and what's known to not work yet.
 
 === working ===
@@ -31,6 +40,8 @@ You can ''apt-get install'' anything that Debian has to offer, including all sor
 * sshd
 * dropbear
 * lighttpd
+* nginx
+* samba
 
 === not working yet ===
 
@@ -48,6 +59,7 @@ You can ''apt-get install'' anything that Debian has to offer, including all sor
 * allow filesystem select in setup (eg. ext2, ext3, ext4, yaffs2?)
 * WiFi Autostart pref - start debian when wifi starts
 * disable screen lock pref - prevent sleep when debian running
+
 
 == sources of inspiration ==
 
