@@ -24,10 +24,13 @@ If you want to use ssh with onion addresses, then install Orbot on your phone, a
 
 == Using LilDebi as a Server ==
 
-Debian gives you a huge array of server software to install and run on your Android device.  It is also possible for Lil' Debi to start and stop everything using the `rc` scripts that all daemons in Debian install.  If you don't want the shutdown procedure to halt/power-off your phone, you need to remove those scripts.  This doesn't always work, so when you run stop in Lil' Debi, it might poweroff your phone.  (in our tests, it powered off in CyanogenMod but not in Blandroid).  To do that, run these commands in your debian shell (via ssh is probably the easiest):
+Debian gives you a huge array of server software to install and run on your Android device.  It is also possible for Lil' Debi to start and stop everything using the `rc` scripts that all daemons in Debian install.  If you don't want the shutdown procedure to halt/power-off your phone, you need to remove those scripts.  This doesn't always work, so when you run stop in Lil' Debi, it might poweroff your phone.  To do that, run these commands in your debian shell (via ssh is probably the easiest):
 
  update-rc.d -f halt remove
  update-rc.d -f reboot remove
+ update-rc.d -f sendsigs remove
+ update-rc.d -f umountfs remove
+ update-rc.d -f umountroot remove
 To have Lil' Debi start and stop everything automatically you need to set up the preferences:
 * Post-start Script: '''/etc/init.d/rc 2'''
 * Pre-stop Script: '''/etc/init.d/rc 0'''
