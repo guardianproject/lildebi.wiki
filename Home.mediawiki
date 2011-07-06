@@ -28,7 +28,6 @@ Debian gives you a huge array of server software to install and run on your Andr
 
  update-rc.d -f halt remove
  update-rc.d -f reboot remove
-
 To have Lil' Debi start and stop everything automatically you need to set up the preferences:
 * Post-start Script: '''/etc/init.d/rc 2'''
 * Pre-stop Script: '''/etc/init.d/rc 0'''
