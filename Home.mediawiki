@@ -1,6 +1,6 @@
-The idea of this app is a super-simple installer for putting Debian on your Android phone.  It requires root, and will probably require Cyanogenmod for the near future.  The big advantage over other methods is that the whole thing runs on the phone, you don't need to prepare anything on a different computer.  It is also a chroot manager, so it'll mount/umount the image file, and start/stop services.  We hope to eventually have the whole Debian init process integrated.
+The idea of this app is a super-simple installer for putting Debian on your Android phone.  It requires root, and will probably require Blandroid/Cyanogenmod for the near future.  The big advantage over other methods is that the whole thing runs on the phone, you don't need to prepare anything on a different computer.  It is also a chroot manager, so it'll mount/umount the image file, and start/stop services.  We hope to eventually have the whole Debian init process integrated, and have some things working now.
 
-https://github.com/guardianproject/lildebi/wiki
+Download a dev build: https://guardianproject.info/builds/lildebi/
 
 To try it on your device, first check if it is supported: [[Supported Devices]]
 
