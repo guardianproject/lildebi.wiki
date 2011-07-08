@@ -63,8 +63,9 @@ You can ''apt-get install'' anything that Debian has to offer, including all sor
 
 == ideas for improvement ==
 
-* use zip instead of tar and unpack in Java
 * make it download debootstrap directly from Debian
+* make it also build/install Ubuntu
+* ability to build a yaffs2 image/partition (then it'll work on any Android device)
 * check supported filesystems and offer them as options (CM supports ext2, Nexus S supports ext4, etc.)
 * allow filesystem select in setup (eg. ext2, ext3, ext4, yaffs2?)
 * WiFi Autostart pref - start debian when wifi starts
