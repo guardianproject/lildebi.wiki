@@ -1,0 +1,23 @@
+This page catalogs what the standard mounts look like for various Android devices:
+
+== T-Mobile myTouch 3G running CyanogenMod ==
+<pre>
+# uname -a
+Linux localhost 2.6.35.9-cyanogenmod #2 PREEMPT Sun Dec 5 19:17:51 EST 2010 armv6l GNU/Linux
+# mount
+rootfs on / type rootfs (ro,relatime)
+tmpfs on /dev type tmpfs (rw,relatime,mode=755)
+devpts on /dev/pts type devpts (rw,relatime,mode=600)
+proc on /proc type proc (rw,relatime)
+sysfs on /sys type sysfs (rw,relatime)
+none on /acct type cgroup (rw,relatime,cpuacct)
+tmpfs on /mnt/asec type tmpfs (rw,relatime,mode=755,gid=1000)
+none on /dev/cpuctl type cgroup (rw,relatime,cpu)
+/dev/block/mtdblock3 on /system type yaffs2 (ro,relatime)
+/dev/block/mtdblock5 on /data type yaffs2 (rw,nosuid,nodev,relatime)
+/dev/block/loop0 on /system/xbin type squashfs (ro,relatime)
+/dev/block/mtdblock4 on /cache type yaffs2 (rw,nosuid,nodev,relatime)
+/dev/block/vold/179:1 on /mnt/sdcard type vfat (rw,dirsync,nosuid,nodev,noexec,relatime,uid=1000,gid=1015,fmask=0702,dmask=0702,allow_utime=0020,codepage=cp437,iocharset=iso8859-1,shortname=mixed,utf8,errors=remount-ro)
+/dev/block/vold/179:1 on /mnt/secure/asec type vfat (rw,dirsync,nosuid,nodev,noexec,relatime,uid=1000,gid=1015,fmask=0702,dmask=0702,allow_utime=0020,codepage=cp437,iocharset=iso8859-1,shortname=mixed,utf8,errors=remount-ro)
+tmpfs on /mnt/sdcard/.android_secure type tmpfs (ro,relatime,size=0k,mode=000)
+</pre>
