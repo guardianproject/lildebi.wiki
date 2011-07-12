@@ -59,15 +59,32 @@ none /dev/cpuctl cgroup rw,relatime,cpu 0 0
 /dev/block/mtdblock4 /cache yaffs2 rw,nosuid,nodev,relatime 0 0
 </pre>
 
-==  ==
+== LG GT540 running Android 1.6 ==
 <pre>
+2.6.29 senthilvel.prabakran@si-rd10-ubld01 #1
+rootfs / rootfs ro 0 0
+tmpfs /dev tmpfs rw,mode=755 0 0
+devpts /dev/pts devpts rw,mode=600 0 0
+proc /proc proc rw 0 0
+sysfs /sys sysfs rw 0 0
+/dev/block/mtdblock8 /data yaffs2 rw,nosuid,nodev 0 0
+/dev/block/mtdblock3 /cache yaffs2 rw,nosuid,nodev 0 0
+tmpfs /sqlite_stmt_journals tmpfs rw,size=4096k 0 0
+/dev/block/mtdblock6 /system yaffs2 ro 0 0
+/dev/block/mtdblock7 /lgdrm yaffs2 rw,nosuid,nodev 0 0
 </pre>
 
-==  ==
+== Micromax A60 with Android 2.1-update1 ==
 <pre>
-</pre>
-
-
-==  ==
-<pre>
+2.6.29-perf kernel@Micromax
+rootfs / rootfs ro 0 0
+tmpfs /dev tmpfs rw,mode=755 0 0
+devpts /dev/pts devpts rw,mode=600 0 0
+proc /proc proc rw 0 0
+sysfs /sys sysfs rw 0 0
+/dev/block/mtdblock1 /system yaffs2 rw 0 0
+/dev/block/mtdblock3 /data yaffs2 rw,nosuid,nodev 0 0
+/dev/block/mtdblock4 /persist yaffs2 rw,nosuid,nodev 0 0
+tmpfs /sqlite_stmt_journals tmpfs rw,size=4096k 0 0
+/dev/block/mtdblock2 /cache yaffs2 rw,nosuid,nodev 0 0
 </pre>
