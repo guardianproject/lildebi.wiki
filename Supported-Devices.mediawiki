@@ -4,6 +4,12 @@ These devices all have support for ext2 filesystem, ''losetup'', and loopback mo
 {|
 ! Device !! OS Version !! supported file systems
 |-
+|HTC Wildfire || CyanogenMod 7.1, Android 2.2.1 || ext2, ext3
+|-
+|HTC Nexus One || CyanogenMod 7.1, Android 2.3 || ext2, ext3
+|-
+|Motorola Droid || CyanogenMod 7.1 || ext2, ext3, ext4
+|-
 | (any with ext2 support) || CyanogenMod 6.1.0 || ext2, ext3, ext4
 |-
 | (any with ext2 support) || CyanogenMod 7 || ext2, ext3, ext4
@@ -15,8 +21,6 @@ These devices all have support for ext2 filesystem, ''losetup'', and loopback mo
 |Barnes & Noble nook wifi 1005x || Android || ext2, ext3
 |-
 |T-Mobile myTouch 3G (HTC Magic)  || Android 2.2.1 || ext2, ext3
-|-
-|HTC Wildfire || Android 2.2.1 || ext2, ext3
 |}
 
 = Bad Devices =
