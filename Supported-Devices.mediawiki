@@ -1,6 +1,6 @@
 To check if your device is supported, see [[Checking Your Device]]
 
-These devices all have support for ext2 filesystem, which lildebi needs for creating a loopback filesystem for the Debian install:
+These devices all have support for ext2 filesystem, ''losetup'', and loopback mounting, which lildebi needs to create and use the Debian chroot image:
 {|
 ! Device !! OS Version !! supported file systems
 |-
