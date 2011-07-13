@@ -18,3 +18,11 @@ These devices all have support for ext2 filesystem, which lildebi needs for crea
 |-
 |HTC Wildfire || Android 2.2.1 || ext2, ext3
 |}
+
+= Bad Devices =
+These are devices with known issues that prevent it from using Lil' Debi:
+{|
+! Device !! OS Version !! problem(s)
+|-
+|T-Mobile myTouch 3G (HTC Magic)  || CyanogenMod 6.1 || starting sshd causes the phone to reboot, Debian's /etc/passwd gets corrupted
+|}
