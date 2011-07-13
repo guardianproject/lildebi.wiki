@@ -12,6 +12,8 @@ These devices we have successfully run Lil' Debi on:
 |Motorola Droid || CyanogenMod 7.1 || ext2, ext3, ext4
 |}
 
+= Potentially Supported Devices =
+
 These devices all have support for ext2 filesystem, ''losetup'', and loopback mounting, which lildebi needs to create and use the Debian chroot image:
 {|
 ! Device !! OS Version !! supported file systems
