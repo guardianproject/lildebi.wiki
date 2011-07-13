@@ -1,6 +1,7 @@
 To check if your device is supported, see [[Checking Your Device]]
 
-These devices all have support for ext2 filesystem, ''losetup'', and loopback mounting, which lildebi needs to create and use the Debian chroot image:
+These devices we have successfully run Lil' Debi on:
+
 {|
 ! Device !! OS Version !! supported file systems
 |-
@@ -9,6 +10,15 @@ These devices all have support for ext2 filesystem, ''losetup'', and loopback mo
 |HTC Nexus One || CyanogenMod 7.1, Android 2.3 || ext2, ext3
 |-
 |Motorola Droid || CyanogenMod 7.1 || ext2, ext3, ext4
+|}
+
+These devices all have support for ext2 filesystem, ''losetup'', and loopback mounting, which lildebi needs to create and use the Debian chroot image:
+{|
+! Device !! OS Version !! supported file systems
+|-
+|HTC Wildfire || Android 2.2.1 || ext2, ext3
+|-
+|HTC Nexus One || Android 2.3 || ext2, ext3
 |-
 | (any with ext2 support) || CyanogenMod 6.1.0 || ext2, ext3, ext4
 |-
