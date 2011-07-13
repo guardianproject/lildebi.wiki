@@ -7,7 +7,7 @@ These devices we have successfully run Lil' Debi on:
 |-
 |HTC Wildfire || CyanogenMod 7.1, Android 2.2.1 || ext2, ext3
 |-
-|HTC Nexus One || CyanogenMod 7.1, Android 2.3 || ext2, ext3
+|HTC Nexus One || CyanogenMod 7.1, Blandroid 2.3 || ext2, ext3
 |-
 |Motorola Droid || CyanogenMod 7.1 || ext2, ext3, ext4
 |}
