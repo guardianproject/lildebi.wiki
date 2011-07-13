@@ -25,7 +25,7 @@ nodev	ramfs
 	yaffs2
 </pre>
 
-Here's the output from a Motorola Droid Verizon running Android 2.2 FRG83G, which does not support ext2:
+Here's the output from a Motorola Droid Verizon running Android 2.2 FRG83G, which does not support ext2 by default (after ''modprobe ext2'' it does):
 <pre>
  $  cat /proc/filesystems
  nodev	sysfs
