@@ -1,0 +1,13 @@
+Services that we have test accounts with:
+
+== XMPP ==
+
+*gptest@jabber.org
+*gptest@jit.si
+*gptest@jabber.ccc.de
+*gptest@limun.org
+
+== SIP ==
+
+* gptest@sip.antisip.com
+* gptest@iptel.org
