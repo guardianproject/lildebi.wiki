@@ -59,6 +59,8 @@ You can ''apt-get install'' anything that Debian has to offer, including all sor
 
 === not working yet ===
 
+Android will deny access to processes that listen to network ports and are not running as root.  To grant access, the app's UID needs to be added to the group that grants access to create internet ports.
+
 * apache
 * jabberd14
 * ejabberd
@@ -73,7 +75,7 @@ You can ''apt-get install'' anything that Debian has to offer, including all sor
 * check supported filesystems and offer them as options (CM supports ext2, Nexus S supports ext4, etc.)
 * allow filesystem select in setup (eg. ext2, ext3, ext4, yaffs2?)
 * WiFi Autostart pref - start debian when wifi starts
-* disable screen lock pref - prevent sleep when debian running
+
 
 
 == sources of inspiration ==
