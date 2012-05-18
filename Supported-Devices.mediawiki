@@ -41,4 +41,5 @@ These are devices with known issues that prevent it from using Lil' Debi:
 ! Device !! OS Version !! problem(s)
 |-
 |T-Mobile myTouch 3G (HTC Magic)  || CyanogenMod 6.1 || starting sshd causes the phone to reboot, Debian's /etc/passwd gets corrupted
+|LG Optimus V || Android 2.2.2 || Only yaffs filesystems, no modprobe support
 |}
