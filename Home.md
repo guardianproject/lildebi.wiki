@@ -2,27 +2,27 @@ The idea of this app is a super-simple installer for putting Debian on your Andr
 
 Download a dev build: https://guardianproject.info/builds/lildebi/
 
-To try it on your device, first check if it is supported: [[Supported Devices]]
+To try it on your device, first check if it is supported: [[Supported Devices]].  If you try it and find if it works for you, then please update the [[Supported Devices]] page with the info about your device.
 
-== some guidelines ==
+## some guidelines
 
 * currently needs a phone with ext2 support (Cyanogenmod, Nexus S?, phones that use ext4)
 * 128MB bare minimum image, just to get things installed
 * 256MB minimum image for something useful
 
-== running the install ==
+## running the install
 
-Currently the install process is quite fragile because it doesn't handle the Android lifecycle.  Your best bet for getting a complete install is to plug in your phone, start the install process, and don't touch the phone while it runs the install.  On an HTC Wildfire, it took under an hour to create a 600MB image and install a Debian/stable basic setup.
+Currently the install process is somewhat fragile because it doesn't handle the Android lifecycle.  Your best bet for getting a complete install is to plug in your phone, start the install process, and don't touch the phone while it runs the install.  On an HTC Wildfire, it took under an hour to create a 600MB image and install a Debian/stable basic setup.
 
 If the install fails, you can try downloading a pre-built image from the github Downloads: [https://github.com/downloads/guardianproject/lildebi/debian-squeeze.img.bz2 debian-squeeze.img.bz2], bunzip2 it, and copy the debian.img to the SD card.
 
-== using Debian ==
+## using Debian
 
-Once the install has finished, you probably want to use debian.  If you have a terminal emulator, you can start there.  We use [https://github.com/jackpal/Android-Terminal-Emulator Android Terminal Emulator]. First run <code>su</code> to get a root shell, then <code>/data/data/info.guardianproject.lildebi/app_bin/debian</code> to set up the Debian chroot.  You should see the shell prompt turn to <code>root@localhost:/#</code>.  Now you can install stuff, like ''sshd'' is especially useful: <code>apt-get install ssh</code> then <code>/etc/init.d/ssh start</code>.
+Once the install has finished, you probably want to use Debian.  If you have a terminal, you can start there.  We use [https://github.com/jackpal/Android-Terminal-Emulator Android Terminal Emulator]. First run <code>su</code> to get a root shell, then <code>/data/data/info.guardianproject.lildebi/app_bin/debian</code> to set up the Debian chroot.  There are also two shortcuts that might work for you: `debian` and `/debian/shell`. You should see the shell prompt turn to <code>root@localhost:/#</code>.  Now you can install stuff, like ''sshd'' is especially useful: <code>apt-get install ssh</code> then <code>/etc/init.d/ssh start</code>.
 
 If you want to use ssh with onion addresses, then install Orbot on your phone, and follow these instructions from Debian/Ubuntu for ssh'ing to your phone: http://www.mancoosi.org/~abate/hidden-ssh-service-tor
 
-== Using LilDebi as a Server ==
+## Using LilDebi as a Server
 
 Debian gives you a huge array of server software to install and run on your Android device.  It is also possible for Lil' Debi to start and stop everything using the `rc` scripts that all daemons in Debian install.  If you don't want the shutdown procedure to halt/power-off your phone, you need to remove some rc init scripts.  This doesn't always work, so when you run stop in Lil' Debi, it might poweroff your phone.  We got it working on Blandroid by running these commands in the debian shell (via ssh is probably the easiest):
 
@@ -31,7 +31,7 @@ Debian gives you a huge array of server software to install and run on your Andr
  update-rc.d -f reboot remove
 </pre>
 
-On CyanogenMod, we had to remove a lot more scripts to prevent it from shutting down, like '''sendsigs'''.  But then '''/etc/init.d/rc 0''' no longer shutdown all of the Debian services.
+On CyanogenMod, we had to remove a lot more scripts to prevent it from shutting down, like `sendsigs'''.  But then '''/etc/init.d/rc 0''' no longer shutdown all of the Debian services.
 
 <pre>
  update-rc.d -f halt remove
@@ -42,14 +42,14 @@ On CyanogenMod, we had to remove a lot more scripts to prevent it from shutting 
 </pre>
 
 To have Lil' Debi start and stop everything automatically you need to set up the preferences:
-* Post-start Script: '''/etc/init.d/rc 2'''
-* Pre-stop Script: '''/etc/init.d/rc 0'''
+* Post-start Script: `/etc/init.d/rc 2'''
+* Pre-stop Script: `/etc/init.d/rc 0'''
 
-== Services that worked for us ==
+## Services that worked for us
 
 You can ''apt-get install'' anything that Debian has to offer, including all sorts of services like HTTP servers, SSH, etc.  Here's the start of a catalog of what's working now, and what's known to not work yet.
 
-=== working ===
+### working
 
 * sshd
 * dropbear
@@ -57,7 +57,7 @@ You can ''apt-get install'' anything that Debian has to offer, including all sor
 * nginx
 * samba
 
-=== not working yet ===
+### not working yet
 
 Android will deny access to processes that listen to network ports and are not running as root.  To grant access, the app's UID needs to be added to the group that grants access to create internet ports.
 
@@ -67,7 +67,7 @@ Android will deny access to processes that listen to network ports and are not r
 * polipo/tor
 
 
-== ideas for improvement ==
+## ideas for improvement
 
 * make it download debootstrap directly from Debian
 * make it also build/install Ubuntu
@@ -78,7 +78,7 @@ Android will deny access to processes that listen to network ports and are not r
 
 
 
-== sources of inspiration ==
+## sources of inspiration
 
 * http://www.saurik.com/id/10
 * http://lanrat.com/android/debian
