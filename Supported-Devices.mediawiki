@@ -12,6 +12,10 @@ These devices we have successfully run Lil' Debi on:
 |Motorola Droid || CyanogenMod 7.1 || ext2, ext3, ext4
 |-
 |Samsung Galaxy S II Skyrocket ATT (SGH-I727) || CyanogenMod 9.0.0-RC2-skyrocket || ext2, ext3, ext4
+|-
+|Samsung Galaxy S II Skyrocket ATT (SGH-I727) || CyanogenMod 9.0.0-RC2-skyrocket || ext2, ext3, ext4
+|-
+|Acer Iconia A500  || Android 4.0.3 || ext2, ext3, ext4
 |}
 
 = Potentially Supported Devices =
