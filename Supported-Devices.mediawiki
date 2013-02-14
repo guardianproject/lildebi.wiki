@@ -50,5 +50,5 @@ These are devices with known issues that prevent it from using Lil' Debi:
 |-
 |LG Optimus V || Android 2.2.2 || Only yaffs filesystems, no modprobe support
 |-
-|Nexus 7|| Android 4.2.1 || Works via SSH only - shell, debian, etc. don't run in Terminal Emulator yet.
+|Nexus 7 || Android 4.2.1 || Works via SSH only - shell, debian, etc. don't run in Terminal Emulator yet.
 |}
