@@ -53,4 +53,6 @@ These are devices with known issues that prevent it from using Lil' Debi:
 |LG Optimus V || Android 2.2.2 || Only yaffs filesystems, no modprobe support
 |-
 |Nexus 7 || Android 4.2.1 || Works via SSH only - shell, debian, etc. don't run in Terminal Emulator yet.
+|-
+|Lenovo LePad y1011 || Android 2.2.1 || After install, works perfectly, but since second start it fails, giving error ".start-debian.sh: line 21: `test-mount-bind': not a valid identifier"
 |}
