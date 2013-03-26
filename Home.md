@@ -9,6 +9,7 @@ To try it on your device, first check if it is supported: [[Supported Devices]].
 * currently needs a phone with ext2 support (Cyanogenmod, Nexus S?, phones that use ext4)
 * 128MB bare minimum image, just to get things installed
 * 256MB minimum image for something useful
+* You can enlarge the image after the fact with "truncate /mnt/sdcard/debian.img -s NEWSIZE", followed by stopping and restarting LilDebian, followed by "resize2fs /dev/loop7".
 
 ## Running the install
 
