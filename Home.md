@@ -19,7 +19,7 @@ If the install fails, you can try downloading a pre-built image from the github 
 
 ## Using Debian
 
-Once the install has finished, you probably want to use Debian.  If you have a terminal, you can start there.  We use [Android Terminal Emulator](https://github.com/jackpal/Android-Terminal-Emulator). First run `su` to get a root shell, then `/data/data/info.guardianproject.lildebi/app_bin/debian` to set up the Debian chroot.  There are also two shortcuts that might work for you: `debian` and `/debian/shell`. You should see the shell prompt turn to `root@localhost:/#`.  Now you can install stuff, like **sshd** is especially useful: `apt-get install ssh` then `/etc/init.d/ssh start`.
+Once the install has finished, you probably want to use Debian.  If you have a terminal, you can start there.  We use [Android Terminal Emulator](https://github.com/jackpal/Android-Terminal-Emulator). First run `su` to get a root shell, then `/data/data/info.guardianproject.lildebi/app_bin/shell` to set up the Debian chroot.  There are also two shortcuts that might work for you: `debian` and `/debian/shell`. You should see the shell prompt turn to `root@localhost:/#`.  Now you can install stuff, like **sshd** is especially useful: `apt-get install ssh` then `/etc/init.d/ssh start`.
 
 If you want to use ssh with onion addresses, then install Orbot on your phone, and follow these instructions from Debian/Ubuntu for ssh'ing to your phone: http://www.mancoosi.org/~abate/hidden-ssh-service-tor
 
