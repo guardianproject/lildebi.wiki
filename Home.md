@@ -57,6 +57,7 @@ You can `apt-get install` anything that Debian has to offer, including all sorts
 * lighttpd
 * nginx
 * samba
+* quasselcore
 
 ### not working yet
 
