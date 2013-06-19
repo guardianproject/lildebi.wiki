@@ -18,6 +18,12 @@ These devices we have successfully run Lil' Debi on:
 |Acer Iconia A500  || Android 4.0.3 || ext2, ext3, ext4
 |-
 |Mele A2000 || Android 4.0.4 || ext2, ext3, ext4
+|-
+|Asus Transformer Prime || Android 4.2 || ext4
+|-
+|HTC Incredible || CyanogenMod 10.1 || ext4
+|-
+|MK808B (TV stick) || Android 4.1 || ext4 
 |}
 
 = Potentially Supported Devices =
