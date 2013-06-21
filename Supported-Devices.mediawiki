@@ -21,8 +21,6 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Asus Transformer Prime || Android 4.2 || ext4
 |-
-|HTC Incredible || CyanogenMod 10.1 || ext4
-|-
 |MK808B (TV stick) || Android 4.1 || ext4 
 |}
 
@@ -61,4 +59,8 @@ These are devices with known issues that prevent it from using Lil' Debi:
 |Nexus 7 || Android 4.2.1 || Works via SSH only - shell, debian, etc. don't run in Terminal Emulator yet.
 |-
 |Lenovo LePad y1011 || Android 2.2.1 || After install, works perfectly, but since second start it fails, giving error ".start-debian.sh: line 21: `test-mount-bind': not a valid identifier"
+|-
+|HTC Incredible || CyanogenMod 10.1 or CyanogenMod 7.2 || gives errors at the end of install, and on fresh startup, related to complete-debian-setup.sh and /etc/init.d/ssh, respectively (no such file in each case). /debian/shell runs, but many things don't work.
+|-
+|Motorola Droid Pro || Android 2.3 || No kernels with loopback and such, and locked bootloader
 |}
