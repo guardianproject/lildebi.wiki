@@ -1,0 +1,17 @@
+If lildebi doesn't allow to open inet sockets the reason could be that the kernel is compiled with CONFIG_ANDROID_PARANOID_NETWORK set to yes. You can observe this even for simple commands like ping where you get an error like
+
+<pre>
+socket: Permission denied</pre>
+
+To open inet sockets anyway, you've to create the user aid_inet and add the user (even root) to the group:
+
+<pre>addgroup  --gid 3003 aid_inet
+adduser root aid_inet</pre>
+
+Log out and log in again and it should work.
+
+If you've daemons like mysql which run under specific non-root accounts you've to add the corresponding users to the aid_inet group, e.g.
+
+<pre> adduser mysql aid_inet</pre>
+
+There's an explanation on http://answerpot.com/showthread.php?3002866-non-root+users+cant+use+network#sthash.YtWqIQD9.dpbs for this
