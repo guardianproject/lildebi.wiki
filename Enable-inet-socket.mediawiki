@@ -1,4 +1,4 @@
-If lildebi doesn't allow to open inet sockets the reason could be that the kernel is compiled with CONFIG_ANDROID_PARANOID_NETWORK set to yes. You can observe this even for simple commands like ping where you get an error like
+If the debian installed by lildebi doesn't allow to open inet sockets the reason could be that the kernel is compiled with CONFIG_ANDROID_PARANOID_NETWORK set to yes. You can observe this even for simple commands like ping where you get an error like
 
 <pre>
 socket: Permission denied</pre>
