@@ -55,6 +55,7 @@ You can `apt-get install` anything that Debian has to offer, including all sorts
 * sshd
 * dropbear
 * lighttpd
+* mysqld
 * nginx
 * samba
 * quasselcore
