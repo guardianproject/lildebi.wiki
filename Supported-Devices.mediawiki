@@ -32,6 +32,8 @@ These devices we have successfully run Lil' Debi on:
 |Philips W832 || Android 4.0.4 || ext2, ext3, ext4
 |-
 |Motorola Xoom (Verizon 4G MZ602 - build JZO54M) || Android 4.1.2 || ext2, ext3, ext4
+|-
+|Motorola Photon 4G || Android 2.3.5  || ext2
 |}
 
 = Potentially Supported Devices =
