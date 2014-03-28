@@ -25,6 +25,8 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Mele A2000 || Android 4.0.4 || ext2, ext3, ext4
 |-
+|Asus Transformer (TF101) || KatKiss 29, Android 4.3.1 || ext2, ext3, ext4
+|-
 |Asus Transformer Prime || Android 4.2 || ext4
 |-
 |MK808B (TV stick) || Android 4.1 || ext4 
