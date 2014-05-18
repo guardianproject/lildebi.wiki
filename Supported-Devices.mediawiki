@@ -38,6 +38,7 @@ These devices we have successfully run Lil' Debi on:
 |Motorola Xoom (Verizon 4G MZ602 - build JZO54M) || Android 4.1.2 || ext2, ext3, ext4
 |-
 |Motorola Photon 4G || Android 2.3.5  || ext2
+|-
 |Nexus 7 3G (2012), rooted || CyanogenMod 10.2+ || ext2, ext3, ext4
 |}
 
