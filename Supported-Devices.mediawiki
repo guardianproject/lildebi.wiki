@@ -31,7 +31,7 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Asus Transformer Prime (TF201) || Android 4.2 || ext4
 |-
-|Asus Transformer Pad (TF300T) || Android 4.1 || ext4
+|Asus Transformer Pad (TF300T) || Android 4.1 || ext2, ext3, ext4
 |-
 |MK808B (TV stick) || Android 4.1 || ext4 
 |-
