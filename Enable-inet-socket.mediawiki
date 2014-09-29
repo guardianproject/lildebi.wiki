@@ -15,3 +15,5 @@ If you've daemons like mysql which run under specific non-root accounts you've t
 <pre> adduser mysql aid_inet</pre>
 
 There's an explanation on http://answerpot.com/showthread.php?3002866-non-root+users+cant+use+network#sthash.YtWqIQD9.dpbs for this
+
+Also, the upcoming `android-permissions` Debian package will make this much easier: https://packages.debian.org/android-permissions
