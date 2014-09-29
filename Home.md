@@ -21,11 +21,23 @@ If the install fails, you can try downloading a pre-built image from the github 
 
 Once the install has finished, you probably want to use Debian.  If you have a terminal, you can start there.  We use [Android Terminal Emulator](https://github.com/jackpal/Android-Terminal-Emulator). First run `su` to get a root shell, then `/data/data/info.guardianproject.lildebi/app_bin/shell` to set up the Debian chroot.  There are also two shortcuts that might work for you: `debian` and `/debian/shell`. You should see the shell prompt turn to `root@localhost:/#`.  Now you can install stuff, like **sshd** is especially useful: `apt-get install ssh` then `/etc/init.d/ssh start`.
 
-If you want to use ssh with onion addresses, then install Orbot on your phone, and follow these instructions from Debian/Ubuntu for ssh'ing to your phone: http://www.mancoosi.org/~abate/hidden-ssh-service-tor
+
+## Support .onion addresses in Debian
+
+If you want to use ssh with onion addresses, then install Orbot on your phone, and follow these instructions from Debian/Ubuntu for ssh'ing to your phone: 
+* http://www.mancoosi.org/~abate/hidden-ssh-service-tor
+
+
+## Install wireshark
+
+* http://balintreczey.hu/blog/run-wireshark-on-android-using-lil-debi/
+
 
 # Using LilDebi as a Server
 
 Debian gives you a huge array of server software to install and run on your Android device.  It is also possible for Lil' Debi to start and stop everything using the `rc` scripts that all daemons in Debian install.  Since the Debian shutdown procedure should not halt/power-off your phone,  some rc init scripts had to be removed.  This doesn't always work, so when you run stop in Lil' Debi, it might poweroff your phone.
+
+For more info, see: 
 
 ## Services that worked for us
 
