@@ -23,28 +23,9 @@ Once the install has finished, you probably want to use Debian.  If you have a t
 
 If you want to use ssh with onion addresses, then install Orbot on your phone, and follow these instructions from Debian/Ubuntu for ssh'ing to your phone: http://www.mancoosi.org/~abate/hidden-ssh-service-tor
 
-## Using LilDebi as a Server
+# Using LilDebi as a Server
 
-Debian gives you a huge array of server software to install and run on your Android device.  It is also possible for Lil' Debi to start and stop everything using the `rc` scripts that all daemons in Debian install.  If you don't want the shutdown procedure to halt/power-off your phone, you need to remove some rc init scripts.  This doesn't always work, so when you run stop in Lil' Debi, it might poweroff your phone.  We got it working on Blandroid by running these commands in the debian shell (via ssh is probably the easiest):
-
-<pre>
- update-rc.d -f halt remove
- update-rc.d -f reboot remove
-</pre>
-
-On CyanogenMod, we had to remove a lot more scripts to prevent it from shutting down, like `sendsigs`.  But then `/etc/init.d/rc 0` no longer shutdown all of the Debian services.
-
-<pre>
- update-rc.d -f halt remove
- update-rc.d -f reboot remove
- update-rc.d -f sendsigs remove
- update-rc.d -f umountfs remove
- update-rc.d -f umountroot remove
-</pre>
-
-To have Lil' Debi start and stop everything automatically you need to set up the preferences:
-* Post-start Script: `/etc/init.d/rc 2`
-* Pre-stop Script: `/etc/init.d/rc 0`
+Debian gives you a huge array of server software to install and run on your Android device.  It is also possible for Lil' Debi to start and stop everything using the `rc` scripts that all daemons in Debian install.  Since the Debian shutdown procedure should not halt/power-off your phone,  some rc init scripts had to be removed.  This doesn't always work, so when you run stop in Lil' Debi, it might poweroff your phone.
 
 ## Services that worked for us
 
@@ -60,6 +41,7 @@ You can `apt-get install` anything that Debian has to offer, including all sorts
 * samba
 * quasselcore
 
+
 ### not working yet
 
 Android will deny access to processes that listen to network ports and are not running as root.  To grant access, the app's UID needs to be added to the group that grants access to create internet ports.
@@ -68,6 +50,7 @@ Android will deny access to processes that listen to network ports and are not r
 * jabberd14
 * ejabberd
 * polipo/tor
+
 
 ## Caveats
 
@@ -79,9 +62,6 @@ Using **su -l** to login into the chroot may result in unsetting of some importa
 
 * make it download debootstrap directly from Debian
 * make it also build/install Ubuntu
-* ability to build a yaffs2 image/partition (then it'll work on any Android device)
-* check supported filesystems and offer them as options (CM supports ext2, Nexus S supports ext4, etc.)
-* allow filesystem select in setup (eg. ext2, ext3, ext4, yaffs2?)
 * WiFi Autostart pref - start debian when wifi starts
 
 
@@ -92,3 +72,4 @@ Using **su -l** to login into the chroot may result in unsetting of some importa
 * http://lanrat.com/android/debian
 * http://androlinux.com/android-ubuntu-development/how-to-install-ubuntu-on-android/
 * http://sven-ola.dyndns.org/repo/debian-kit-en.html
+* https://wiki.debian.org/ChrootOnAndroid
