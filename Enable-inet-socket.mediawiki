@@ -1,19 +1,21 @@
-If the debian installed by lildebi doesn't allow to open inet sockets the reason could be that the kernel is compiled with CONFIG_ANDROID_PARANOID_NETWORK set to yes. You can observe this even for simple commands like ping where you get an error like
+If the Debian installed by lildebi doesn't allow to open network sockets, the reason could be that the kernel is compiled with CONFIG_ANDROID_PARANOID_NETWORK set to yes. This is the Android permissions at work.  Users need to have `INTERNET` permission, and that is implemented using a group id (gid). You can observe this even for simple commands like ping where you get an error like
 
 <pre>
 socket: Permission denied</pre>
 
-To open inet sockets anyway, you've to create the user aid_inet and add the user (even root) to the group:
+To To open inet sockets anyway, you've to setup the Android permissions groups and users, then add the user (even root) to the group:
 
-<pre>addgroup  --gid 3003 aid_inet
-adduser root aid_inet</pre>
+<pre>
+dpkg -i /data/data/info.guardianproject.lildebi/app_bin/android-permissions_0.1_all.deb
+adduser root inet
+</pre>
 
 Log out and log in again and it should work.
 
 If you've daemons like mysql which run under specific non-root accounts you've to add the corresponding users to the aid_inet group, e.g.
 
-<pre> adduser mysql aid_inet</pre>
+<pre> adduser mysql inet</pre>
 
 There's an explanation on http://answerpot.com/showthread.php?3002866-non-root+users+cant+use+network#sthash.YtWqIQD9.dpbs for this
 
-Also, the upcoming `android-permissions` Debian package will make this much easier: https://packages.debian.org/android-permissions
+Also, the `android-permissions` Debian package makes this much easier: https://packages.debian.org/android-permissions
