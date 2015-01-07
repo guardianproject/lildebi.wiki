@@ -46,6 +46,8 @@ These devices we have successfully run Lil' Debi on:
 |Nexus 7 3G (2012), rooted || CyanogenMod 10.2+ || ext2, ext3, ext4
 |-
 |Moto G (1st Gen) || CyanogenMod 11 || ext4
+|-
+|Sony Xperia M, rooted || CyanogenMod 11+ || ext2, ext3, ext4
 |}
 
 = Potentially Supported Devices =
