@@ -43,6 +43,8 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Motorola Photon 4G || Android 2.3.5  || ext2
 |-
+|Nexus 5, rooted || Android 4.4.4 || ext2, ext3, ext4
+|-
 |Nexus 7 3G (2012), rooted || CyanogenMod 10.2+ || ext2, ext3, ext4
 |-
 |Moto G (1st Gen) || CyanogenMod 11 || ext4
