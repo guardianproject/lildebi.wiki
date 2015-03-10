@@ -75,6 +75,7 @@ Using **su -l** to login into the chroot may result in unsetting of some importa
 * make it download debootstrap directly from Debian
 * make it also build/install Ubuntu
 * WiFi Autostart pref - start debian when wifi starts
+* Adding various 'Install Profiles'
 
 
 
