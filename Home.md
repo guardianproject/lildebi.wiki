@@ -52,13 +52,13 @@ You can `apt-get install` anything that Debian has to offer, including all sorts
 * nginx
 * samba
 * quasselcore
+* apache2
 
 
 ### not working yet
 
 Android will deny access to processes that listen to network ports and are not running as root.  To grant access, the app's UID needs to be added to the group that grants access to create internet ports.
 
-* apache
 * jabberd14
 * ejabberd
 * polipo/tor
