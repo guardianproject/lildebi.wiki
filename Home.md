@@ -63,7 +63,7 @@ Android will deny access to processes that listen to network ports and are not r
 * ejabberd
 * polipo/tor
 
-If you have a non-root user that cannot access the internet (but the root user can), it may be because the Android kernel setting CONFIG_ANDROID_PARANOID_NETWORK is not granting the user permission because they are not assigned to the correct group. Refer to [this Arch Linux page](http://archlinuxarm.org/forum/viewtopic.php?f=9&t=4611)
+If you have a non-root user that cannot access the internet (but the root user can), it may be because the Android kernel setting CONFIG_ANDROID_PARANOID_NETWORK is not granting the user permission because they are not assigned to the correct group. Refer to [the Enable inet socket page on this wiki](https://github.com/guardianproject/lildebi/wiki/Enable-inet-socket) or to [this Arch Linux page](http://archlinuxarm.org/forum/viewtopic.php?f=9&t=4611)
 
 
 ## Caveats
