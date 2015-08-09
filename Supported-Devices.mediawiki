@@ -52,6 +52,9 @@ These devices we have successfully run Lil' Debi on:
 |Moto G (1st Gen) || CyanogenMod 11 || ext4
 |-
 |Sony Xperia M, rooted || CyanogenMod 11+ || ext2, ext3, ext4
+|-
+|simvalley mobile, AW-414.Go || Android 4.2.2 || ext2
+|-
 |}
 
 = Potentially Supported Devices =
