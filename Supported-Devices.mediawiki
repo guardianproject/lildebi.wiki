@@ -27,6 +27,8 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Samsung Galaxy Tab 3 7'' (SM-T210R) || Android 4.1.2 || ext4
 |-
+|Acer Liquid Mini E310  || rooted CyanogenMod Android 2.3.6 || ext2, ext3, ext4
+|-
 |Acer Iconia A500  || Android 4.0.3 || ext2, ext3, ext4
 |-
 |Mele A2000 || Android 4.0.4 || ext2, ext3, ext4
