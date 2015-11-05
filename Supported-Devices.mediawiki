@@ -21,6 +21,8 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Samsung Galaxy S II Skyrocket Rogers (SGH-I727R) || rooted Stock Android 4.1.2 || ext2, ext3, ext4
 |-
+|Samsung Galaxy S III (GT-I9300) || CyanogenMod 11-20150901-SNAPSHOT-XNG3CAO3G0-i9300 || ext2, ext3, ext4
+|-
 |Samsung Galaxy Y (S5360) || Android 2.3.6 || ext2, ext3
 |-
 |Samsung Galaxy Note II LTE || Android 4.1.2 || ext4
