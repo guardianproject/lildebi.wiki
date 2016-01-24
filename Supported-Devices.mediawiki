@@ -57,6 +57,8 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Sony Xperia M, rooted || CyanogenMod 11+ || ext2, ext3, ext4
 |-
+|Viewsonic Viewpad7e (old), rooted || Android 2.3.1 || ext2, ext3, ext4
+|-
 |simvalley mobile, AW-414.Go || Android 4.2.2 || ext2
 |-
 |}
