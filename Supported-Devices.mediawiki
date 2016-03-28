@@ -25,6 +25,8 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Samsung Galaxy Y (S5360) || Android 2.3.6 || ext2, ext3
 |-
+|Samsung Galaxy W (I-8150) || Cyanogenmod 10.2-20140913-UNOFFICIAL-ancora || ext2, ext3, ext4
+|-
 |Samsung Galaxy Note II LTE || Android 4.1.2 || ext4
 |-
 |Samsung Galaxy Tab 3 7'' (SM-T210R) || Android 4.1.2 || ext4
