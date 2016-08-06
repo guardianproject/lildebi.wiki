@@ -11,6 +11,8 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Motorola Droid || CyanogenMod 7.1 || ext2, ext3, ext4
 |-
+|Samsung Galaxy Ace GT-S5830 || StockLite v8     || ext2, ext3, ext4
+|-
 |Samsung Galaxy S   (GT-I9000) || CyanogenMod 10.2.1     || ext2, ext3, ext4
 |-
 |Samsung Galaxy S II (GT-I9100) || CyanogenMod 10.1.3-i9100 || ext2, ext3, ext4
