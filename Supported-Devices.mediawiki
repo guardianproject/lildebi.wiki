@@ -59,7 +59,7 @@ These devices we have successfully run Lil' Debi on:
 |-
 |Moto G (1st Gen) || CyanogenMod 11 || ext4
 |-
-|Sony Xperia U, rooted || Android 4.1.2 || ext2, ext3, ext4
+|Sony Xperia U, rooted || Android 4.1.2, Stock Android 4.0.4 || ext2, ext3, ext4
 |-
 |Sony Xperia M, rooted || CyanogenMod 11+ || ext2, ext3, ext4
 |-
