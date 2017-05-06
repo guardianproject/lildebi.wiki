@@ -66,6 +66,7 @@ Android will deny access to processes that listen to network ports and are not r
 If you have a non-root user that cannot access the internet (but the root user can), it may be because the Android kernel setting CONFIG_ANDROID_PARANOID_NETWORK is not granting the user permission because they are not assigned to the correct group. Refer to [the Enable inet socket page on this wiki](https://github.com/guardianproject/lildebi/wiki/Enable-inet-socket) or to [this Arch Linux page](http://archlinuxarm.org/forum/viewtopic.php?f=9&t=4611)
 
 check this [link](https://github.com/guardianproject/lildebi/issues/6) if you get `socket error` while running tor. Run:
+
     groupadd -g 3003 sockets
     usermod -G sockets debian-tor
 
