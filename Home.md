@@ -68,7 +68,7 @@ If you have a non-root user that cannot access the internet (but the root user c
 check this [link](https://github.com/guardianproject/lildebi/issues/6) if you get `socket error` while running tor. Run:
 
     groupadd -g 3003 sockets
-    usermod -G sockets debian-tor
+    usermod -g sockets debian-tor
 
 
 ## Caveats
